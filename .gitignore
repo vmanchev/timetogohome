@@ -1,0 +1,53 @@
+# --- Gradle ---
+.gradle/
+build/
+**/build/
+
+# --- Local configuration ---
+local.properties
+
+# --- IDE (Android Studio / IntelliJ) ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Optional: keep code styles if you want team consistency
+#.idea/codeStyles/
+#.idea/inspectionProfiles/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Android specific ---
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Generated files ---
+*.apk
+*.ap_
+*.aab
+
+# --- Kotlin ---
+*.kotlin_module
+
+# --- Keystore / signing ---
+*.jks
+*.keystore
+
+# --- Firebase / Google services (if present) ---
+google-services.json
+
+# --- NDK ---
+obj/
+libs/
+
+# --- Temporary files ---
+*.tmp
+*.bak
+*.swp
